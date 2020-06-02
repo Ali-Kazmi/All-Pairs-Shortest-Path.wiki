@@ -11,8 +11,14 @@ Here I will be comparing the following algorithm's performance for the APSP prob
 - floyd_warshall_parallel_nb (my implementation, numba parallel- releases python gill and uses multiple threads) 
 - (todo) floyd_warshall_semiring (min, + semiring implementation) 
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Algorithm  |  Small Graph (1700x1700 adj matrix,  |  Medium Graph |   |   |   |
+|---|---|---|---|---|---|
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
