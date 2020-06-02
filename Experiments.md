@@ -1,5 +1,5 @@
 Welcome to the All-Pairs-Shortest-Path wiki!
-Here I will be comparing the following algorithm's performance for the APSP problem. For the code, please see the jupyter notebook of this repo. These will all use the floyd warshall algorithm (note other algorithms can also do this, like networkX's all pairs bellman ford. But we won't worry about those here) 
+Here I will be comparing the performance of several implementations of Floyd Warshall on the APSP problem. For the code, please see the jupyter notebook of this repo. These will all use the floyd warshall algorithm (note other algorithms can also do this, like networkX's all pairs bellman ford. But we won't worry about those here) 
 
 - floyd_warshall (network x) 
 - floyd_warshall_numpy (networkX) 
@@ -15,12 +15,12 @@ The chart below summarizes the findings.
 
 | Implementation of FW  |  Small Graph |  Medium Graph | Notes  |  |   |
 |---|---|---|---|---|---|
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
+| NetworkX FW |   |   |   |   |   |
+|  NetworkX FW numpy  |   |   |   |   |   |
+|  Scipy |   |   |   |   |   |
+|  FW simple |   |   |   |   |   |
+|  FW numba |   |   |   |   |   |
+|  FW parallel numba |   |   |   |   |   |
+|  FW semiring |   |   |   |   |   |
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
