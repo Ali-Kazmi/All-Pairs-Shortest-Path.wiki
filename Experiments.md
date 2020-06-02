@@ -1,8 +1,6 @@
 Welcome to the All-Pairs-Shortest-Path wiki!
-Here I will be comparing the following algorithm's performance for the APSP problem. For the code, please see the jupyter notebook of this repo. 
+Here I will be comparing the following algorithm's performance for the APSP problem. For the code, please see the jupyter notebook of this repo. These will all use the floyd warshall algorithm (note other algorithms can also do this, like networkX's all pairs bellman ford. But we won't worry about those here) 
 
-- all pairs djikstra path (networkx) 
-- all pairs bellman ford path (network x)  
 - floyd_warshall (network x) 
 - floyd_warshall_numpy (networkX) 
 - shortest_path(method='FW') (scipy)  
@@ -11,7 +9,11 @@ Here I will be comparing the following algorithm's performance for the APSP prob
 - floyd_warshall_parallel_nb (my implementation, numba parallel- releases python gill and uses multiple threads) 
 - (todo) floyd_warshall_semiring (min, + semiring implementation) 
 
-| Algorithm  |  Small Graph (1700x1700 adj matrix,  |  Medium Graph |   |   |   |
+I will use the following graphs: 
+
+The chart below summarizes the findings. 
+
+| Implementation of FW  |  Small Graph |  Medium Graph | Notes  |  |   |
 |---|---|---|---|---|---|
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
