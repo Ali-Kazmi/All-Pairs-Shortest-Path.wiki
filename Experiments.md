@@ -19,7 +19,7 @@ I took the best of 3 runs, using python's timeit magic
 | Implementation of FW  |  Small Graph |  Medium Graph | Notes | | | 
 |---|---|---|---|---|---|
 | NetworkX FW |  (3 trials didn't finish in 20 minutes) | N/A | Extremely slow. The implementation returns a dictionary of the shortest paths. The data type is also a network x graph, which could be slowing it down  |   |   |
-|  NetworkX FW numpy  | 18.2 sec  |   |   |   |   |
+|  NetworkX FW numpy  | 18.2 sec  |  4 min 51 sec |   |   |   |
 |  Scipy |  408 ms | 9.7 sec  |   |   |   |
 |  FW simple | (tests didn't finish in 10 minutes)  | (tests didn't finish in an hour)  |   |   |   |
 |  FW numba | 8.25 sec | 2 minutes 9 seconds  | Numba compiling slows down the first run.   |   |   |
