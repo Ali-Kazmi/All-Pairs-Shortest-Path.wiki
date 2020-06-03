@@ -10,12 +10,14 @@ Here I will be comparing the performance of several implementations of Floyd War
 - (todo) floyd_warshall_semiring (min, + semiring implementation) 
 
 I will use the following graphs: 
-
+- small graph: 1695 nodes, 999 edges (taken from california road data) 
+- 
 The chart below summarizes the findings. 
+I took the best of 3 runs, using python's timeit magic 
 
-| Implementation of FW  |  Small Graph |  Medium Graph | Notes  |  |   |
+| Implementation of FW  |  Small Graph |  Medium Graph | Notes 
 |---|---|---|---|---|---|
-| NetworkX FW |   |   |   |   |   |
+| NetworkX FW |  (3 trials didn't finish in 20 minutes) | n/a  |  |   |   |
 |  NetworkX FW numpy  |   |   |   |   |   |
 |  Scipy |   |   |   |   |   |
 |  FW simple |   |   |   |   |   |
