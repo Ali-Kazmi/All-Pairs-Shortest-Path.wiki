@@ -4,6 +4,7 @@ Here I will be comparing the performance of several implementations of Floyd War
 Progress as of 6/3:
 - benchmarked the different implementations on small and medium graphs (results below)
 - parallelized the numba version (and did correctness checks to be safe) 
+- numba overhead of JIT: it works by compiling it on the first run. Subsequent runs don't need to do the compile. The overhead is noticeable for small problems (on the level of seconds). When it gets into minutes for a problem, the differences due to compilation are small. 
 
 Implementations to compare:
 - floyd_warshall (network x) 
