@@ -5,14 +5,13 @@ Progress as of 6/3:
 - benchmarked the different implementations on small and medium graphs (results below)
 - parallelized the numba version (and did correctness checks to be safe) 
 
-
+Implementations to compare:
 - floyd_warshall (network x) 
 - floyd_warshall_numpy (networkX) 
 - shortest_path(method='FW') (scipy)  
 - floyd_warshall_simple (my implementation, no optimizations) 
 - floyd_warshall_nb (my implementation, numba single threaded) 
 - floyd_warshall_parallel_nb (my implementation, numba parallel- releases python gil and uses multiple threads) 
-- (todo) floyd_warshall_semiring (min, + semiring implementation) 
 
 I will use the following graphs: 
 - small graph: 1695 nodes, 999 edges (taken from california road data, top 1000 rows of the nodes and the edges) 
