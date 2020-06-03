@@ -23,7 +23,7 @@ I took the best of 3 runs, using python's timeit magic
 
 | Implementation of FW  |  Small Graph |  Medium Graph | Notes | | | 
 |---|---|---|---|---|---|
-| NetworkX FW |  (3 trials didn't finish in 20 minutes) | N/A | Extremely slow. The implementation returns a dictionary of the shortest paths (it by default also computes predecessors and just doesn't return it. The data type is also a network x graph, which could be slowing it down  |  https://networkx.github.io/documentation/networkx-1.10/_modules/networkx/algorithms/shortest_paths/dense.html#floyd_warshall |   |
+| NetworkX FW |  (3 trials didn't finish in 20 minutes) | (tests didn't finish in an hour) | Extremely slow. The implementation returns a dictionary of the shortest paths (it by default also computes predecessors and just doesn't return it. The data type is also a network x graph, which could be slowing it down  |  https://networkx.github.io/documentation/networkx-1.10/_modules/networkx/algorithms/shortest_paths/dense.html#floyd_warshall |   |
 |  NetworkX FW numpy  | 18.2 sec  |  4 min 51 sec | This uses the semiring min + implementation. It also returns a numpy matrix   | https://networkx.github.io/documentation/networkx-1.10/_modules/networkx/algorithms/shortest_paths/dense.html#floyd_warshall_numpy  |   |
 |  Scipy |  408 ms | 9.7 sec  |  This is the fastest. It uses cython and specifies types, and uses sparse matix representations when possible. It also uses numpy.  |  https://github.com/scipy/scipy/blob/master/scipy/sparse/csgraph/_shortest_path.pyx |   |
 |  FW simple | (tests didn't finish in 10 minutes)  | (tests didn't finish in an hour)  |   |   |   |
