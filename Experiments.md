@@ -6,7 +6,7 @@ Here I will be comparing the performance of several implementations of Floyd War
 - shortest_path(method='FW') (scipy)  
 - floyd_warshall_simple (my implementation, no optimizations) 
 - floyd_warshall_nb (my implementation, numba single threaded) 
-- floyd_warshall_parallel_nb (my implementation, numba parallel- releases python gill and uses multiple threads) 
+- floyd_warshall_parallel_nb (my implementation, numba parallel- releases python gil and uses multiple threads) 
 - (todo) floyd_warshall_semiring (min, + semiring implementation) 
 
 I will use the following graphs: 
@@ -17,12 +17,12 @@ I took the best of 3 runs, using python's timeit magic
 
 | Implementation of FW  |  Small Graph |  Medium Graph | Notes | | | 
 |---|---|---|---|---|---|
-| NetworkX FW |  (3 trials didn't finish in 20 minutes) | n/a  |  |   |   |
-|  NetworkX FW numpy  |   |   |   |   |   |
-|  Scipy |   |   |   |   |   |
-|  FW simple |   |   |   |   |   |
-|  FW numba |   |   |   |   |   |
-|  FW parallel numba |   |   |   |   |   |
+| NetworkX FW |  (3 trials didn't finish in 20 minutes) | Extremely slow. The implementation returns a dictionary of the shortest paths. The data type is also a network x graph, which could be slowing it down  |  |   |   |
+|  NetworkX FW numpy  | 18.2 sec  |   |   |   |   |
+|  Scipy |  383 ms |   |   |   |   |
+|  FW simple |  1.81 sec |   |   |   |   |
+|  FW numba |  First run (jit compile): 127 ms Fastest run: 2.2 ms | The slowest run was 58x longer than the fastest. That's numba compiling  |   |   |   |
+|  FW parallel numba |  fastest: 6.6 ms. Slowest run was 96.58 times slower than this! |   |   |   |   |
 |  FW semiring |   |   |   |   |   |
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
