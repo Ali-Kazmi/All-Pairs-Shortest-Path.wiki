@@ -10,19 +10,20 @@ Here I will be comparing the performance of several implementations of Floyd War
 - (todo) floyd_warshall_semiring (min, + semiring implementation) 
 
 I will use the following graphs: 
-- small graph: 1695 nodes, 999 edges (taken from california road data) 
-- 
+- small graph: 1695 nodes, 999 edges (taken from california road data, top 1000 rows of the nodes and the edges) 
+- medium graph: 4228 nodes, 2998 edges (more rows from the same data above, 3000 of each) 
+- big graph: 
 The chart below summarizes the findings. 
 I took the best of 3 runs, using python's timeit magic 
 
 | Implementation of FW  |  Small Graph |  Medium Graph | Notes | | | 
 |---|---|---|---|---|---|
-| NetworkX FW |  (3 trials didn't finish in 20 minutes) | Extremely slow. The implementation returns a dictionary of the shortest paths. The data type is also a network x graph, which could be slowing it down  |  |   |   |
+| NetworkX FW |  (3 trials didn't finish in 20 minutes) | N/A | Extremely slow. The implementation returns a dictionary of the shortest paths. The data type is also a network x graph, which could be slowing it down  |   |   |
 |  NetworkX FW numpy  | 18.2 sec  |   |   |   |   |
-|  Scipy |  383 ms |   |   |   |   |
-|  FW simple |  1.81 sec |   |   |   |   |
-|  FW numba |  First run (jit compile): 127 ms Fastest run: 2.2 ms | The slowest run was 58x longer than the fastest. That's numba compiling  |   |   |   |
-|  FW parallel numba |  fastest: 6.6 ms. Slowest run was 96.58 times slower than this! |   |   |   |   |
+|  Scipy |  408 ms | 9.7 sec  |   |   |   |
+|  FW simple | (tests didn't finish in 10 minutes)  |   |   |   |   |
+|  FW numba | 8.25 sec |  | Numba compiling slows down the first run.   |   |   |
+|  FW parallel numba |  fastest: 5.9 sec |   |  Raw runs for the small graph: [20.062070552000478, 17.761675238000862, 17.823350083999685]. This shows the numba compile time being noticeable |   |   |
 |  FW semiring |   |   |   |   |   |
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
