@@ -15,7 +15,7 @@ I will use the following graphs:
 The chart below summarizes the findings. 
 I took the best of 3 runs, using python's timeit magic 
 
-| Implementation of FW  |  Small Graph |  Medium Graph | Notes 
+| Implementation of FW  |  Small Graph |  Medium Graph | Notes | |
 |---|---|---|---|---|---|
 | NetworkX FW |  (3 trials didn't finish in 20 minutes) | n/a  |  |   |   |
 |  NetworkX FW numpy  |   |   |   |   |   |
