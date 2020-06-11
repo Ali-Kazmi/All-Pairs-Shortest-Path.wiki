@@ -28,7 +28,7 @@ I took the best of 3 runs, using python's timeit magic
 |  Scipy |  408 ms | 9.7 sec  |  This is the fastest. It uses cython and specifies types, and uses sparse matix representations when possible. It also uses numpy.  |  https://github.com/scipy/scipy/blob/master/scipy/sparse/csgraph/_shortest_path.pyx |   |
 |  FW simple | (tests didn't finish in 10 minutes)  | (tests didn't finish in an hour)  |   |   |   |
 |  FW numba | 8.25 sec | 2 minutes 9 seconds  | Numba compiling slows down the first run.   |   |   |
-|  FW parallel numba |  5.9 sec | 1 min 30 seconds  |  Raw runs for the small graph: [20.062070552000478, 17.761675238000862, 17.823350083999685]. This shows the numba compile time being noticeable. It's less noticeable for the medium graph, as all 3 runs there were approximately the same (275.5 or 275.6 for all).  |   | FW semiring numba (parallel)  |
+|  FW parallel numba |  5.9 sec | 1 min 30 seconds  |  Raw runs for the small graph: [20.062070552000478, 17.761675238000862, 17.823350083999685]. This shows the numba compile time being noticeable. It's less noticeable for the medium graph, as all 3 runs there were approximately the same (275.5 or 275.6 for all).  |   |  | FW semiring numba (parallel) 
 | |   |   |   |   |   |
 |   |   |   |   |   |   |
 |   |   |   |   |   |   |
