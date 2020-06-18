@@ -10,6 +10,17 @@ Progress as of 6/18:
 |  parallel | 51 seconds  | Cython and cython prange | 
 |  parallel semiring  | 42 seconds  | Cython and min,+  | 
 
+I also tried different indexing on the parallel numba implementation, but that only sped it up by 3 seconds on what took a minute and 11 seconds before (a graph of 4228 nodes). Details for that graph are below. 
+
+For a graph of 4228 nodes: 
+
+| implementation   |  speed | notes  |   
+|---|---|---|
+|  numba | 1 minute and 8 seconds  |  I still feel like i'm missing something in my implementation | 
+|  scipy |  9.4 seconds |  original scipy. Uses cython | 
+|  parallel |  8.7 seconds | Cython and cython prange (my impl.) | 
+|  parallel semiring  | 8.3 seconds  | Cython and min,+ (my impl)| 
+
 Progress as of 6/3:
 - benchmarked the different implementations on small and medium graphs (results below)
 - parallelized the numba version (and did correctness checks to be safe) 
