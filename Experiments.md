@@ -1,6 +1,16 @@
 Welcome to the All-Pairs-Shortest-Path wiki!
 Here I will be comparing the performance of several implementations of Floyd Warshall on the APSP problem. For the code, please see the jupyter notebook of this repo. 
 
+Progress as of 6/18: 
+- Took SCIPY's code, parallelized it, and turned it into min, +. Ran expreiments on a graph with 5590 nodes and 4995 edges. Results summarized below 
+|  Implementation | Speed  | Notes  |   |
+|---|---|---|---|
+| Scipy  | 59 seconds  |  Uses cython. |   |
+|  parallel | 51 seconds  | Uses cython prange  |   |
+| parallel semiring |  42 seconds | min +  |   |
+
+
+
 Progress as of 6/3:
 - benchmarked the different implementations on small and medium graphs (results below)
 - parallelized the numba version (and did correctness checks to be safe) 
