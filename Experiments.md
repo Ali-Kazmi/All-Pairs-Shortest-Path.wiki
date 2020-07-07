@@ -2,14 +2,14 @@ Welcome to the All-Pairs-Shortest-Path wiki!
 Here I will be comparing the performance of several implementations of Floyd Warshall on the APSP problem. For the code, please see the jupyter notebook of this repo. 
 
 Progress as of 7/7
-- watched lots of SIAM Mathematics of Data Science lecutres on relevant topics. Notes here: 
+- watched lots of SIAM Mathematics of Data Science lecutres on relevant topics. Notes here: https://github.com/Ali-Kazmi/All-Pairs-Shortest-Path/wiki/Lecture-Notes 
 - Parallelized the numba code, results below: (note: these were on a weaker machine than the cython versions below due to colab's resource allocation. Just compare them against themselves) 
 
 | implementation   |  speed | notes  |   
 |---|---|---|
-|  numba |  2 minute 37 seconds |   | 
-|  numba parallel | 2 minute 1 seconds  | | 
-|  numba parallel semiring | ???  |  | 
+|  numba |  2 minute 37 seconds |  normal numba code | 
+|  numba parallel | 2 minute 1 seconds  | prange| 
+|  numba parallel semiring | 1 minute 37 seconds  | prange+semir | 
 
 Progress as of 6/24: 
 Finished implementing a numba version of FW (fixed bugs). All the relevant correctness checks are done in the notebook. I also cleaned up the notebook significantly by deleting lots of failed trials (most that were detailed below) to make it easier to read.  
