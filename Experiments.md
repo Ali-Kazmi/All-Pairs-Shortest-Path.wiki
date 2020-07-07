@@ -11,7 +11,7 @@ Progress as of 7/7
 |  numba parallel | 2 minute 1 seconds  | prange| 
 |  numba parallel semiring | 1 minute 37 seconds  | prange+semir | 
 |  scipy |  2 min 27 seconds | library implementation, uses cython | 
-|  cython parallel | 1 min 0 seconds | prange (note: colab allocated a better computer again... 0.9 ram now) | 
+|  cython parallel | 1 min 0 seconds | prange (note: colab allocated more ram again... 0.9 gb now) | 
 |  cython parallel semiring |  45.3 seconds | prange+semir | 
 
 Progress as of 6/24: 
