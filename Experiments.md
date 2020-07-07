@@ -7,8 +7,8 @@ Progress as of 7/7
 
 | implementation   |  speed | notes  |   
 |---|---|---|
-|  numba |  ?? |   | 
-|  numba parallel | ???  | | 
+|  numba |  2 minute 37 seconds |   | 
+|  numba parallel | 2 minute 1 seconds  | | 
 |  numba parallel semiring | ???  |  | 
 
 Progress as of 6/24: 
