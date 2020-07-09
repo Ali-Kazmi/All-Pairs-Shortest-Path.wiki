@@ -1,1 +1,1 @@
-Welcome to the All-Pairs-Shortest-Path wiki!
+Welcome to the All-Pairs-Shortest-Path wiki! For work I've been doing, please click on the experiments tab to the right. For some notes i've taken on lectures, go for (surprise) the lecture notes tab. 
