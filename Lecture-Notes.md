@@ -38,3 +38,9 @@ These lectures were from a Siam Mathematics for Data Science conference in 2020,
 - Kronecker product is not usually just defined then solved; that would be reundant. The better way is to use a streaming kronecker product when we do it on the fly (discarding what we don't need). Uses gpu and fancy graph partitioning stuff. (lol he mentions how python was slow using cython. I need to read this paper: A high throughput solver for marginalized graph kernels on GPU). 
 - A more applicable example: markov cluster algorithm (used for protein similarity). # edges between any 2 nodes in a cluster is greater than # paths to different clusters. Random walks remain within a cluster, so we can compute probabilities by squaring the matrix. It needs to be pruned to avoid too much density. Boils down to sparse matrix multiply. (these are trillion edge graphs, so we can't materialize the square. We have to do subsets at a time). The HPC version of MCL (this) can do protein foldings that the older algorithm never could. Supercomputer accelerated as well to utilize as many gpu's as possible. 3 of the 5 codes they benchmarked are open sorce, todo: look at this. Paper: optimizing high performance markov clustering for pre-exascale architectures. 
 - spGEMM for DNA read overlapping! Long reads, goal is finding overlaps. Matrix multiplications can generate overlap matrix using a semiring and using the algebra a lot. (A*Atranspose). (note: he has a youtube channel with longer talks on these things, hpc for bioinf) 
+
+
+
+todo: look at the following 
+- https://www.youtube.com/channel/UCy5RC1dUy0OStfM8WzRE5HA/videos
+- https://github.com/gunrock/graphblast
